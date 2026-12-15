@@ -193,9 +193,10 @@ def code_to_data(code: str) -> dict:
     Returns some key world bank data of the country given its ISO Alpha-2 or Alpha-3 country code.
 
     >>> code_to_data('VN')
-    {'area': 331340.0, 'population': 97468029}
+    {'area': 331340.0, 'population': 97468029, 'population_female_percent': 50.6}
     >>> code_to_data('KR')
-    {'area': 100410.0, 'population': 51744876}
+    {'area': 100410.0, 'population': 51744876, 'population_female_percent': 50.1}
+
     >>> code_to_data('IND')
     {'area': 3287260.0, 'population': 1407563842, 'population_female_percent': 48.39}
     >>> code_to_data('ZI')
