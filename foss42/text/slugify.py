@@ -37,7 +37,7 @@ def slugify(text: str,
     'draft-no-2-txt'
 
     >>> slugify("Я ♥ борщ")
-    'ia-borshch'
+    'ia-hearts-borshch'
 
     >>> slugify("ÜBER Über ")
     'uber-uber'
